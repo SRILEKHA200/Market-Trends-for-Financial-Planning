@@ -12,3 +12,12 @@ This project analyzes customer review sentiment to adjust revenue forecast assum
 
 ## Tools & Tech
 Python, TextBlob, HuggingFace, Pandas, Power BI
+## Dashboard Preview
+**Sentiment Distribution by Product**
+![Bar Chart](chart1_bar.png)
+
+**Overall Customer Sentiment Split** 
+![Pie Chart](chart2_pie.png)
+
+**Sentiment vs Product Rating**
+![Scatter Plot](chart3_scatter.png)
